@@ -1,0 +1,27 @@
+BÀI ĐĂNG (tiếng Việt, plain text — Toản tự đăng, chưa đăng)
+------------------------------------------------------------
+Ở xa quê, có năm nào anh chị suýt quên ngày giỗ của ông bà không?
+
+Giỗ thì tính theo ngày Âm, mà lịch trên điện thoại chỉ toàn ngày Dương. Muốn tra phải mò từng tháng, nhớ thì sợ nhầm ngày, tới hôm đó mới sực nhớ thì đã muộn. Mà ngày giỗ đâu phải để nhớ cho có — đó là ngày cả nhà sum họp, thắp nén hương cho ông bà, cho con cháu nhớ về cội nguồn.
+
+Em làm TN Lịch Nhà cho cả nhà mình dùng: ghi ngày giỗ một lần theo Âm lịch, app tự tính ra ngày Dương mỗi năm, nhắc trước để kịp thu xếp về nhà. Tới ngày thì mở ra là có sẵn bài văn khấn, chỉ việc đọc theo. App còn xem được ngày Âm Dương, ngày đẹp, nhắc cả sinh nhật hay việc nhà sắp tới.
+
+App miễn phí, không quảng cáo, chữ to nút to, cô chú lớn tuổi nhìn qua là dùng được. Cả nhà tải về dùng thử, thấy cần thêm gì thì bình luận góp ý giúp em nhé.
+
+Cảm ơn cả nhà nhiều ạ!
+
+#TNLichNha #SoGioGiaToc #LichAm
+
+BÌNH LUẬN ĐẦU TIÊN (Toản đăng ngay dưới bài)
+------------------------------------------------------------
+Link tải app TN Lịch Nhà cho điện thoại Android:
+https://github.com/TheodoreNguyenSa/tn-lich-nha/releases/tag/v1.4.0
+Tải file TNLichNha-v1.4.0.apk rồi cài trực tiếp, cho phép cài đặt ứng dụng không xác định khi máy hỏi lần đầu.
+
+Bản web dùng ngay trên điện thoại / máy tính không cần cài đặt:
+[LINK WEB — Toản thêm link web TN Lịch Nhà vào đây khi đăng]
+
+GHI CHÚ CHO TOẢN (không đăng kèm):
+- Bài trên viết theo kiểu hook + nỗi đau, không liệt kê version hay sửa gì.
+- Link web chưa điền được vì bản web TN Lịch Nhà đang chạy trên Space fullstack, không có link công khai để đưa vào bình luận — Toản dán link web của app vào chỗ [LINK WEB] khi đăng, hoặc bảo Bột cấp link web trước rồi sửa lại bình luận này.
+- Chưa đăng gì lên Facebook — chỉ soạn sẵn.
