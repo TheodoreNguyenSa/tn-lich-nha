@@ -24,7 +24,7 @@ import android.webkit.WebViewClient;
  * GitHub release) so they open in the browser, not inside the WebView.
  */
 public class MainActivity extends Activity {
-    public static final String VERSION = "1.4.0";
+    public static final String VERSION = "1.5.0";
     public static final String UPDATE_REPO = "TheodoreNguyenSa/tn-lich-nha";
     private static final String CHANNEL_ID = "lichnha_reminders";
     private WebView webView;
