@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.toannguyeninoz.lichnha"
+    android:versionCode="1"
+    android:versionName="1.4.0">
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="28" />
+    <!-- INTERNET: only for the auto-update check (GitHub releases API) and
+         opening Buy Me a Coffee / website links in the browser. The calendar,
+         memorial book and prayers all work offline. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Needed to install an update APK the app downloaded itself. The user
+         still has to allow "Install unknown apps" for this app once. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <application
+        android:label="@string/app_name"
+        android:icon="@drawable/icon"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".MainActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
